@@ -1,10 +1,10 @@
-# VengeGuard
+# Venge Tool
 
-VengeGuard improves the **Cast Vengeance Other** player-menu order and displays party members who do not currently have Vengeance active.
+Venge Tool improves the **Cast Vengeance Other** player-menu order and displays party members who do not currently have Vengeance active.
 
 ## Target priority
 
-When multiple **Cast Vengeance Other** entries are present, VengeGuard orders them so the top of the menu prioritises:
+When multiple **Cast Vengeance Other** entries are present, Venge Tool orders them so the top of the menu prioritises:
 
 1. Party members who do not currently have Vengeance active.
 2. Players who are not in your RuneLite Party.
@@ -15,19 +15,19 @@ Only Vengeance Other entries are reordered; other menu entries are left in place
 
 ## Unvenged party overlay
 
-VengeGuard can display a movable overlay on the game screen listing party members who do not currently have Vengeance active. It updates using the RuneLite Party plugin's shared Vengeance status and displays **Everyone venged!** when all other logged-in party members are venged.
+Venge Tool can display a movable overlay on the game screen listing party members who do not currently have Vengeance active. It updates using the RuneLite Party plugin's shared Vengeance status and displays **Everyone venged!** when all other logged-in party members are venged.
 
-The overlay can be enabled or disabled with **Show unvenged party overlay** in VengeGuard's configuration. It is enabled by default.
+The overlay can be enabled or disabled with **Show unvenged party overlay** in Venge Tool's configuration. It is enabled by default.
 
 ## Optional removal test
 
-Open VengeGuard's configuration to enable **Test menu removal**. When enabled, VengeGuard attempts to remove Vengeance Other entries for party members with active Vengeance and Ironman accounts instead of leaving them at the bottom.
+Open Venge Tool's configuration to enable **Test menu removal**. When enabled, Venge Tool attempts to remove Vengeance Other entries for party members with active Vengeance and Ironman accounts instead of leaving them at the bottom.
 
 This is a test setting and should be validated in-game before relying on it.
 
 ## Party requirement
 
-Enable RuneLite's built-in **Party** plugin and be in the same party as other players for VengeGuard to use their shared Vengeance status. The Party plugin must be able to share the Vengeance data type.
+Enable RuneLite's built-in **Party** plugin and be in the same party as other players for Venge Tool to use their shared Vengeance status. The Party plugin must be able to share the Vengeance data type.
 
 ## Debugging
 
@@ -35,7 +35,7 @@ Enable RuneLite's built-in **Party** plugin and be in the same party as other pl
 
 ## Important notes
 
-- VengeGuard only changes the local right-click menu; it does not cast spells or interact with the game automatically.
+- Venge Tool only changes the local right-click menu; it does not cast spells or interact with the game automatically.
 - Ironman detection relies on the account-type icon being present in the target text supplied by RuneLite for that menu entry.
 - Party Vengeance status is only available for players in your current RuneLite Party and may be briefly stale between status updates.
 - The overlay excludes your own character and lists other logged-in party members only.
