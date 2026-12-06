@@ -28,10 +28,10 @@ import org.slf4j.LoggerFactory;
 
 @PluginDependency(PartyPlugin.class)
 @PluginDescriptor(
-    name = "VengeGuard",
+    name = "Venge Tool",
     description = "Prioritises Vengeance Other targets and tracks unvenged party members.",
     tags = {"vengeance", "magic", "party", "ironman"},
-    configName = "vengeguard"
+    configName = "venge-tool"
 )
 public class VengeGuardPlugin extends Plugin
 {
